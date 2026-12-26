@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">WinBox</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_console">8086 Console</string>
+    <string name="nav_inspector">Inspector</string>
+    <string name="nav_containers">Containers</string>
+    <string name="action_import_exe">Import .EXE</string>
+    <string name="action_run_8086">Run 8086</string>
+    <string name="action_inspect">Inspect</string>
+    <string name="action_export_config">Export Config</string>
+    <string name="action_copy_script">Copy Script</string>
+    <string name="action_share_report">Share Report</string>
+    <string name="action_step">Step</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_run">Run</string>
+    <string name="action_add_container">New Container</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="hero_badge">REAL 8086 ENGINE + PE ANALYZER</string>
+    <string name="hero_title">Windows Binary Lab</string>
+    <string name="hero_subtitle">Run 16-bit DOS programs natively on a live 8086 CPU or inspect any Win32/Win64 .EXE with Wine &amp; Box64 container profiles.</string>
+    <string name="cd_app_hero">WinBox workstation banner</string>
+    <string name="cd_empty_binary">No binary selected illustration</string>
+    <string name="cd_import_exe">Import Windows executable file</string>
+    <string name="cd_run_program">Run program in 8086 emulator</string>
+    <string name="cd_step_instruction">Execute single 8086 instruction</string>
+    <string name="cd_reset_vm">Reset virtual CPU and memory</string>
+    <string name="cd_delete_item">Remove item</string>
+    <string name="cd_share_config">Share launch script</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="honesty_banner_title">Win32 / Win64 Native Runtime Required</string>
+    <string name="honesty_banner_body">Modern PE32/PE32+ desktop apps require an external Wine + Box64/FEX-Emu rootfs on ARM64 Android. Below is the real parsed binary analysis and an exportable launch config ready for Winlator or Termux-Box64.</string>
+    <string name="dos_banner_body">16-bit x86 real-mode binary runs live on the built-in pure-Kotlin 8086 CPU &amp; 80x25 VGA display.</string>
+</resources>

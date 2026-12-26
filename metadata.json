@@ -1,0 +1,6 @@
+{
+  "name": "WinBox",
+  "description": "Real 8086 DOS emulator, PE32/PE32+ Windows .exe binary inspector, and Wine/Box64 container manager for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
